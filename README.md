@@ -21,4 +21,4 @@ Animalul trebuie sa reactioneze corect (de exemplu: hranire → stare fericita)
 
 e.Proiectul nu este doar un tutorial pentru ca este un sistem complet interactiv cu logica pe stari, care combina mai multi senzori, iesiri si comportamente bazate pe timp. 
 
-f. Nu, nu am nevoie:)
+f. Da, am nevoie:)
